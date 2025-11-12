@@ -1,0 +1,64 @@
+
+.form-page {
+  background-color: #fcf1d3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.form-container {
+  background: #ffe05c;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  text-align: center;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+  transition: background 0.3s;
+}
+
+button.login-btn {
+  background: orange;
+}
+
+button.login-btn:hover {
+  background: #0056b3;
+}
+
+button.register-btn {
+  background: orange;
+}
+
+button.register-btn:hover {
+  background: rgb(133, 133, 172);
+}
+
+.form-container a {
+  display: block;
+  margin-top: 10px;
+  color: #007bff;
+  font-size: 14px;
+}
+
+.form-container a:hover {
+  text-decoration: underline;
+}
+
